@@ -238,6 +238,10 @@ p { line-height: 1.85; font-size: 0.98rem; }
 .section { padding: 8rem 0; }
 .rule.centered { margin-left: auto; margin-right: auto; }
 .muted-copy { color: var(--muted); margin-bottom: 2.4rem; }
+.reel { margin: 0 0 2.6rem; }
+.reel iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #0f0c0a; }
+.reel figcaption { margin-top: 1rem; font-family: var(--serif); font-style: italic; font-size: 1.3rem; }
+.reel figcaption a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
 .empty-note { border: 1px solid var(--line-light); padding: 2.4rem 2rem; margin-bottom: 2.6rem; font-family: var(--serif); font-style: italic; font-size: 1.3rem; }
 .about-text p + p { margin-top: -1rem; }
 .btn-row.left { justify-content: flex-start; }
