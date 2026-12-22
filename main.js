@@ -25,3 +25,15 @@ const thanks = document.getElementById('thanks-msg');
 if (thanks && params.get('form') === 'society') {
   thanks.textContent = 'Welcome to House of Brammer. You will be the first to hear our news.';
 }
+
+// Media page: fit the Instagram feed to the height Instagram reports, so new rows of posts are not cut off
+const igFeed = document.getElementById('ig-feed');
+if (igFeed) {
+  window.addEventListener('message', e => {
+    if (e.origin !== 'https://www.instagram.com' || e.source !== igFeed.contentWindow) return;
+    let msg;
+    try { msg = JSON.parse(e.data); } catch { return; }
+    const height = msg && msg.type === 'MEASURE' && msg.details && Number(msg.details.height);
+    if (height > 0) igFeed.style.height = `${height + 2}px`; // + top and bottom border
+  });
+}

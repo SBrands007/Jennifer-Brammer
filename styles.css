@@ -293,6 +293,9 @@ p { line-height: 1.85; font-size: 0.98rem; }
 }
 .ig-link:hover { border-color: #000; }
 
+/* Instagram feed: the height fits one row of posts until main.js applies the exact height Instagram reports */
+.ig-feed { display: block; width: 100%; height: calc(min(1180px, 100vw - 3rem) / 3 + 225px); border: 1px solid var(--line-light); background: #fff; }
+
 /* SEO: visual-only heading styles so semantic tags can change without changing the look */
 .hero-title { font-family: var(--serif); font-weight: 400; text-transform: uppercase; line-height: 1.02; letter-spacing: 0.04em; color: #f5efe6; font-size: clamp(2.8rem, 7vw, 5.6rem); }
 h1.as-h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); letter-spacing: 0.08em; color: var(--ink); margin-bottom: 2rem; }
